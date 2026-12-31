@@ -1,0 +1,1 @@
+{"name":"huzaifa-khan-intro","private":true,"type":"module","scripts":{"dev":"vite --port 9001 --strictPort --host 127.0.0.1","build":"vite build"},"dependencies":{"@fontsource-variable/hanken-grotesk":"^6.0.2","vite":"^8.4.6"}}
